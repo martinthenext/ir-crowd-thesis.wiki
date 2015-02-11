@@ -1,2 +1,2 @@
 Welcome to the ir-crowd-thesis wiki!
-:dancer: 
+:dancer: :+1: 
